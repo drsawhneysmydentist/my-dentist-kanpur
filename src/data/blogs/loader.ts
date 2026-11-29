@@ -10,6 +10,10 @@ const contentMap: Record<
   string,
   () => Promise<{ slug: string; content: string }>
 > = {
+  "how-to-choose-best-dentist-in-kanpur": () =>
+    import("./how-to-choose-best-dentist-in-kanpur"),
+  "electric-vs-manual-toothbrushes": () =>
+    import("./electric-vs-manual-toothbrushes"),
   "early-cavity-detection-kanpur-dentist": () =>
     import("./early-cavity-detection-kanpur-dentist"),
   "clear-aligners-vs-traditional-braces-kanpur": () =>

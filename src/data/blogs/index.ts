@@ -28,6 +28,56 @@ export interface BlogMeta {
 // ----------------------------------------------------------------
 export const blogRegistry: BlogMeta[] = [
   {
+    slug: "how-to-choose-best-dentist-in-kanpur",
+    title: "Best Dentist in Kanpur – How to Choose the Right Dental Clinic?",
+    excerpt:
+      "How to choose a dentist in Kanpur: check qualifications, experience, hygiene and costs, compare treatments, and know what to ask. A practical guide from Dr. Sawhney's My Dentist, Kakadeo.",
+    seoTitle: "Best Dentist in Kanpur: How to Choose",
+    metaDescription:
+      "Looking for the best dentist in Kanpur? Learn how to check qualifications, hygiene, technology and costs, and what to expect at a Kakadeo dental clinic.",
+    date: "2026-11-28",
+    featuredImage: "/images/blogs/dentist-with-dental-operating-microscope-kanpur.webp",
+    alt: "Dentist standing beside a dental operating microscope at Dr. Sawhney's My Dentist, a dental clinic in Kakadeo, Kanpur",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Dental Tips",
+    schemaType: "BlogPosting",
+    keywords: [
+      "best dentist in Kanpur",
+      "best dental clinic in Kanpur",
+      "dentist in Kanpur",
+      "dentist near me",
+      "dental clinic near me",
+      "dentist in Kakadeo Kanpur",
+      "dentist in Naveen Nagar",
+      "how to choose a dentist",
+    ],
+  },
+  {
+    slug: "electric-vs-manual-toothbrushes",
+    title: "Electric vs. Manual Toothbrushes: Which Is Better for Your Teeth?",
+    excerpt:
+      "Electric or manual toothbrush? See what Cochrane, the ADA and the NHS say about plaque, gum health, braces, children and cost, and how to choose the right brush.",
+    seoTitle: "Electric vs Manual Toothbrush Guide",
+    metaDescription:
+      "Electric or manual toothbrush? See what Cochrane, ADA and NHS say about plaque, gum health, braces, kids and cost, and how to choose the right brush.",
+    date: "2026-11-26",
+    featuredImage: "/images/blogs/electric-vs-manual-toothbrushes.webp",
+    alt: "A manual toothbrush and an electric toothbrush held side by side for comparison against a white tiled wall",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Dental Tips",
+    schemaType: "BlogPosting",
+    keywords: [
+      "electric vs manual toothbrush",
+      "electric toothbrush vs manual toothbrush",
+      "which toothbrush is better",
+      "best toothbrush for teeth",
+      "electric toothbrush benefits",
+      "best toothbrush for gum health",
+      "how often to change toothbrush",
+      "dentist in Kanpur",
+    ],
+  },
+  {
     slug: "early-cavity-detection-kanpur-dentist",
     title: "Can Dentists Detect Cavities Before Tooth Pain? The Future of Early Cavity Detection in 2026",
     excerpt:
