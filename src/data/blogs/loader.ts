@@ -10,6 +10,10 @@ const contentMap: Record<
   string,
   () => Promise<{ slug: string; content: string }>
 > = {
+  "dentist-for-diabetic-patients-kanpur-specialized-dental-care-kakadeo": () =>
+    import("./dentist-for-diabetic-patients-kanpur-specialized-dental-care-kakadeo"),
+  "dentist-for-pregnant-women-kanpur-safe-dental-care-kakadeo": () =>
+    import("./dentist-for-pregnant-women-kanpur-safe-dental-care-kakadeo"),
   "how-to-choose-best-dentist-in-kanpur": () =>
     import("./how-to-choose-best-dentist-in-kanpur"),
   "electric-vs-manual-toothbrushes": () =>
