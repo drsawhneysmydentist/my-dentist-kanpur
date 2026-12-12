@@ -28,6 +28,46 @@ export interface BlogMeta {
 // ----------------------------------------------------------------
 export const blogRegistry: BlogMeta[] = [
   {
+    slug: "best-dental-specialist-in-kanpur",
+    title: "Best Dentist in Kanpur: How to Choose the Right Dental Specialist for Your Smile",
+    excerpt:
+      "How to choose a dental specialist in Kanpur: compare qualifications, match root canal, implant and braces needs to the right doctor, and know what to ask. A guide from Dr. Sawhney's My Dentist, Kakadeo.",
+    seoTitle: "Best Dentist in Kanpur: Find a Specialist",
+    metaDescription:
+      "Looking for the best dentist in Kanpur? Learn how to compare dental specialists, check qualifications and match treatments to the right doctor in Kakadeo.",
+    date: "2026-12-12",
+    featuredImage: "/images/blogs/best-dental-specialist-in-kanpur-my-dentist-clinic-kakadeo.webp",
+    alt: "Treatment room with dental chair and overhead light at Dr. Sawhney's My Dentist, a dental clinic in Kakadeo, Kanpur",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Dental Tips",
+    schemaType: "BlogPosting",
+    keywords: [
+      "best dentist in Kanpur",
+      "best dental clinic in Kanpur",
+      "dentist in Kanpur",
+      "best dental doctor in Kanpur",
+      "dental specialist in Kanpur",
+      "dentist near me",
+      "dental clinic near me",
+      "experienced dentist in Kanpur",
+      "MDS dentist in Kanpur",
+      "family dentist in Kanpur",
+      "best root canal treatment in Kanpur",
+      "dental implants in Kanpur",
+      "best orthodontist in Kanpur",
+      "Invisalign in Kanpur",
+      "braces treatment in Kanpur",
+      "smile makeover in Kanpur",
+      "teeth whitening in Kanpur",
+      "dentist in Kakadeo",
+      "dentist in Naveen Nagar",
+      "dentist near Pandu Nagar",
+      "dentist near Sharda Nagar",
+      "dentist near Swaroop Nagar",
+      "dentist in Kanpur Uttar Pradesh",
+    ],
+  },
+  {
     slug: "dentist-for-diabetic-patients-kanpur-specialized-dental-care-kakadeo",
     title: "Dentist for Diabetic Patients in Kanpur — Specialized Dental Care at Kakadeo",
     excerpt:

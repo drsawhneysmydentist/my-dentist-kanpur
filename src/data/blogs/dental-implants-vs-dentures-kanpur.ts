@@ -115,6 +115,8 @@ export const content = `
 <p>Because the same clinic handles both dental implants in Kanpur and denture-based prosthodontics, the recommendation you receive is based on what suits your mouth and your life — not on which single treatment a clinic happens to specialise in.</p>
 <p><a href="/contact">Book Your Consultation Today →</a></p>
 
+<p>You can also read how our <a href="/blog/best-dental-specialist-in-kanpur">dental specialists in Kakadeo</a> divide implant, root canal and orthodontic care.</p>
+
 <h2 id="faqs">8. Frequently Asked Questions</h2>
 
 <h3>Are dental implants better than dentures?</h3>

@@ -149,6 +149,8 @@ export const content = `
 <p>Oral health is closely linked to general health, as the <a href="https://www.who.int/news-room/fact-sheets/detail/oral-health" target="_blank" rel="noopener noreferrer">World Health Organization's oral health fact sheet</a> explains, and most oral conditions are largely preventable when caught early.</p>
 <p><em>This article is for general information and does not replace a personal examination or advice from a qualified dentist.</em></p>
 
+<p>For a closer look at specialist training and who treats what, see our guide on <a href="/blog/best-dental-specialist-in-kanpur">choosing the right dental specialist for your smile</a>.</p>
+
 <h2 id="faqs">Frequently Asked Questions About Finding a Dentist in Kanpur</h2>
 
 <h3>How do I find the best dentist in Kanpur?</h3>

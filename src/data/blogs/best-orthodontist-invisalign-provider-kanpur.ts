@@ -66,6 +66,8 @@ Your browser does not support embedded video.
 <p>The clinic is open evenings (Monday–Saturday, 4 PM–9 PM) and Sunday mornings (11 AM–2 PM), which tends to suit patients balancing work or school schedules. A <strong>consultation fee of ₹500</strong> applies for an initial assessment, after which a personalised treatment plan and cost estimate are provided based on your specific case.</p>
 <p>If you're weighing up braces or Invisalign in Kanpur, <a href="/contact">booking a consultation</a> is the most reliable way to get a plan built around your actual bite and alignment — not a generic estimate.</p>
 
+<p>For the bigger picture across all treatments, see <a href="/blog/best-dental-specialist-in-kanpur">how to choose the right dental specialist in Kanpur</a>.</p>
+
 <h2 id="faqs">9. Frequently Asked Questions</h2>
 
 <h3>Who is the best orthodontist in Kanpur?</h3>

@@ -239,6 +239,8 @@ export const content = `
 </table>
 </div>
 
+<p>If you are comparing clinics more broadly, our article on <a href="/blog/best-dental-specialist-in-kanpur">choosing a dentist and dental specialist in Kanpur</a> sets out what to check.</p>
+
 <h2 id="why-my-dentist">15. Why Patients Choose Dr Sawhney’s My Dentist for Root Canal Treatment</h2>
 <p><strong>Dr Sawhney’s My Dentist – A Super Speciality Dental Clinic</strong>, located at 117/L-1/455A, Naveen Nagar, Near Panacea Hospital, Kakadeo, Kanpur, has been treating patients since 2005 — meaning we've now cared for the same families across two decades, from grandparents to grandchildren.</p>
 <ul>

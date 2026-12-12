@@ -77,6 +77,8 @@ export const content = `
 </ul>
 <p>A good clinic welcomes these questions. The consultation fee at My Dentist is ₹500, and personalised quotes are given after assessment.</p>
 
+<p>To see which of our doctors treats which concern, read our guide on <a href="/blog/best-dental-specialist-in-kanpur">which dental specialist suits your problem</a>.</p>
+
 <h2 id="faqs">Frequently Asked Questions</h2>
 <h3>How do I find the best dental clinic in Kanpur?</h3>
 <p>Focus on fit rather than fame. Check the qualifications of the treating dentist, ask whether specialists are available for your treatment, look at genuine patient reviews and make sure the clinic explains costs before starting.</p>

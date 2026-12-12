@@ -80,6 +80,8 @@ export const content = `
 <p>Dr Sawhney's My Dentist has operated as a <strong>dental clinic in Kakadeo</strong>, Kanpur since 2005, and describes itself as a super specialty clinic — meaning treatment across disciplines is led by postgraduate specialists rather than general practitioners. Root canal treatment and implant dentistry specifically are led by <a href="/root-canal-treatment-kanpur">Dr. Asheesh K. Sawhny, an MDS Endodontist and AAID-certified Implantologist</a>, alongside a wider team that includes a dedicated MDS orthodontist. The clinic is easily reached by patients across Kakadeo and the surrounding Pandu Nagar, Naveen Nagar, and Sharda Nagar localities, as well as the wider <strong>dentist in Kakadeo Kanpur</strong> search area.</p>
 <p>The clinic is open evenings (Monday–Saturday, 4 PM–9 PM) and Sunday mornings (11 AM–2 PM), which tends to suit patients balancing work or school schedules. If a tooth has been bothering you, or you're weighing up your options after losing one, <a href="/contact">booking a consultation</a> with Dr. Asheesh Sawhny is the most reliable way to get a plan built around your actual tooth and bone condition — not a generic estimate.</p>
 
+<p>Not sure whether you need an endodontist, an orthodontist or a surgeon? Our guide to <a href="/blog/best-dental-specialist-in-kanpur">comparing dental specialists in Kanpur</a> explains the differences.</p>
+
 <h2 id="faqs">9. Frequently Asked Questions</h2>
 
 <h3>Who is an Endodontist?</h3>
