@@ -28,6 +28,58 @@ export interface BlogMeta {
 // ----------------------------------------------------------------
 export const blogRegistry: BlogMeta[] = [
   {
+    slug: "oral-cancer-symptoms-early-signs-screening-kanpur",
+    title: "Oral Cancer Symptoms in India: Early Warning Signs, Tobacco Risks & Screening in Kanpur",
+    excerpt:
+      "Learn the early signs of oral cancer, why a mouth ulcer that will not heal needs checking, how tobacco and supari raise the risk, and what a dental screening in Kanpur involves.",
+    seoTitle: "Oral Cancer Symptoms & Screening",
+    metaDescription:
+      "Mouth ulcer not healing for two weeks? Learn early oral cancer symptoms, tobacco risks and what a dental screening visit in Kanpur involves.",
+    date: "2026-12-20",
+    featuredImage: "/images/blogs/oral-cancer-symptoms-screening-kanpur-dental-examination.webp",
+    alt: "Close-up of a person lifting their upper lip with a finger to show red, inflamed gums, a reminder to check the mouth for changes",
+    imagePosition: "50% 60%",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Oral Health",
+    schemaType: "BlogPosting",
+    keywords: [
+      "oral cancer symptoms",
+      "mouth cancer symptoms in India",
+      "early signs of oral cancer",
+      "mouth ulcer not healing",
+      "tobacco effects on oral health",
+      "oral cancer screening in Kanpur",
+      "gutka and oral cancer",
+      "white patch in mouth",
+      "dentist in Kanpur",
+    ],
+  },
+  {
+    slug: "hollywood-smile-makeover-india-cost-veneers-aligners-guide",
+    title: "Hollywood Smile Makeover in India: Cost, Veneers, Teeth Whitening & Clear Aligners – Complete Guide",
+    excerpt:
+      "What a Hollywood smile makeover includes, how veneers, teeth whitening and clear aligners differ, what affects the cost in India, and what a good quote should contain.",
+    seoTitle: "Hollywood Smile Makeover Cost in India",
+    metaDescription:
+      "Hollywood smile makeover in India: how veneers, whitening and clear aligners are planned, what affects cost, and what to ask a Kanpur cosmetic dentist.",
+    date: "2026-12-16",
+    featuredImage: "/images/blogs/hollywood-smile-makeover-india-cost-guide-kanpur.webp",
+    alt: "Smiling man with bright, even teeth, an example of a Hollywood smile makeover result",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Treatments",
+    schemaType: "BlogPosting",
+    keywords: [
+      "Hollywood smile makeover",
+      "smile makeover cost in India",
+      "dental veneers in India",
+      "clear aligners treatment cost",
+      "teeth whitening",
+      "porcelain vs composite veneers",
+      "smile makeover in Kanpur",
+      "cosmetic dentist in Kanpur",
+    ],
+  },
+  {
     slug: "best-dental-specialist-in-kanpur",
     title: "Best Dentist in Kanpur: How to Choose the Right Dental Specialist for Your Smile",
     excerpt:

@@ -109,6 +109,8 @@ export const content = `
 <p>Call: <strong>+91 98385 00100</strong></p>
 <p><a href="/contact">Book your pre-wedding consultation →</a></p>
 
+<p>For a fuller look at veneers, whitening, aligners and what affects cost, see our <a href="/blog/hollywood-smile-makeover-india-cost-veneers-aligners-guide">Hollywood smile makeover guide</a>.</p>
+
 <h2 id="faqs">8. Frequently Asked Questions</h2>
 
 <h3>How early should I see a dentist before my wedding?</h3>

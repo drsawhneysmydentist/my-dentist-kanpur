@@ -74,6 +74,8 @@ export const content = `
 <h2 id="why-my-dentist">Orthodontic Care at Dr Sawhney's My Dentist, Kakadeo</h2>
 <p>Patients looking for the best orthodontist in Kanpur, an Invisalign dentist in Kanpur, or so-called invisible braces in Kanpur are really asking one question: which plan fits my teeth? At our dental clinic in Kanpur, Dr. Karuna Singh Sawhny assesses braces and clear aligners side by side, while <a href="/dr-asheesh-sawhny">Dr. Asheesh K. Sawhny</a> (BDS, MDS, 21 years of experience) is on hand for any root canal or restorative needs best settled before alignment begins. Read our guide to the <a href="/blog/best-orthodontist-invisalign-provider-kanpur">best orthodontist and Invisalign provider in Kanpur</a>, or our broader guide to the <a href="/blog/best-dentist-in-kanpur">best dentist in Kanpur</a>. Planning aligners before an event? See our <a href="/blog/wedding-smile-dental-treatment-kanpur">wedding smile guide</a>. We are open Monday to Saturday 4 PM–9 PM and Sunday 11 AM–2 PM.</p>
 
+<p>If aligners are the first step of a cosmetic plan, see how they fit with veneers and whitening in our <a href="/blog/hollywood-smile-makeover-india-cost-veneers-aligners-guide">Hollywood smile makeover guide</a>.</p>
+
 <h2 id="faqs">Frequently Asked Questions</h2>
 
 <h3>Are clear aligners better than braces?</h3>

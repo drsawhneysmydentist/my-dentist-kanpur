@@ -10,6 +10,10 @@ const contentMap: Record<
   string,
   () => Promise<{ slug: string; content: string }>
 > = {
+  "oral-cancer-symptoms-early-signs-screening-kanpur": () =>
+    import("./oral-cancer-symptoms-early-signs-screening-kanpur"),
+  "hollywood-smile-makeover-india-cost-veneers-aligners-guide": () =>
+    import("./hollywood-smile-makeover-india-cost-veneers-aligners-guide"),
   "best-dental-specialist-in-kanpur": () =>
     import("./best-dental-specialist-in-kanpur"),
   "dentist-for-diabetic-patients-kanpur-specialized-dental-care-kakadeo": () =>

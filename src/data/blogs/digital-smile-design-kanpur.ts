@@ -70,6 +70,8 @@ export const content = `
 <p>You can see the clinic's broader technology setup on the <a href="/about">about page</a>, and read more about <a href="/cosmetic-dentistry">cosmetic dentistry options</a> and the <a href="/smile-makeover-kanpur">smile makeover process</a>. If you are also comparing clinics, our guide to <a href="/blog/best-dental-clinic-in-kanpur-choosing-right-specialist">choosing a dental clinic in Kanpur</a> covers what to look for.</p>
 <p><a href="https://g.page/r/CaVXm8iv5Wd1EAE/review">View Dr Sawhney's My Dentist on Google</a> to see patient ratings and reviews.</p>
 
+<p>If you are planning veneers or a full cosmetic plan, our <a href="/blog/hollywood-smile-makeover-india-cost-veneers-aligners-guide">Hollywood smile makeover guide</a> explains the options and what affects cost.</p>
+
 <h2 id="faqs">Frequently Asked Questions</h2>
 <h3>What is digital smile design?</h3>
 <p>It is a technology-assisted way of planning cosmetic dental treatment, using photographs and digital scans to create a computer-generated preview of your proposed smile before treatment begins.</p>

@@ -46,6 +46,8 @@ export const content = `
 <h2 id="my-dentist">8. Preventive Dental Care at Dr Sawhney's My Dentist</h2>
 <p>At <strong>Dr Sawhney's My Dentist</strong>, Kakadeo, preventive visits include a full oral examination, professional scaling and polishing, and — where needed — fluoride application, carried out by MDS-qualified specialists rather than being treated as a quick add-on before a bigger procedure. For families, preventive check-ups are also the easiest way to catch problems in children early, alongside the specific guidance covered in our <a href="/paediatric-dentistry">paediatric dentistry</a> care. If gum disease is already present, our <a href="/gum-treatment-periodontics-kanpur">gum treatment and periodontics</a> team manages it from the same clinic. As one of the more established names among dental clinics in Kanpur, the goal at every preventive visit is simple: catch small problems while they're still small.</p>
 
+<p>Regular check-ups also include a look at the soft tissues of your mouth. To know which changes need prompt attention, read our guide to <a href="/blog/oral-cancer-symptoms-early-signs-screening-kanpur">oral cancer symptoms and screening in Kanpur</a>.</p>
+
 <h2 id="faqs">9. Frequently Asked Questions</h2>
 
 <h3>How often should I really visit the dentist?</h3>

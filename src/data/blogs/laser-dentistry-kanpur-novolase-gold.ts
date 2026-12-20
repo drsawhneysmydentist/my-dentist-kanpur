@@ -94,6 +94,8 @@ export const content = `
 </ul>
 <p>Facial swelling or severe pain needs prompt attention, and the clinic offers <a href="/emergency-dentist-kanpur">same-day emergency care</a>. Regular check-ups also help catch problems early, as our <a href="/preventive-dentistry-kanpur">preventive dentistry page</a> explains.</p>
 
+<p>A mouth ulcer that does not heal needs to be examined to find its cause, whatever supportive treatment is used. Our guide to <a href="/blog/oral-cancer-symptoms-early-signs-screening-kanpur">oral cancer symptoms and screening in Kanpur</a> explains the warning signs.</p>
+
 <h2 id="faqs">Frequently Asked Questions</h2>
 <h3>What is laser dentistry?</h3>
 <p>It is the use of a dental laser, a focused beam of light energy, to assist with tasks such as disinfection, soft-tissue treatment and supporting healing. It works alongside conventional dental care.</p>
