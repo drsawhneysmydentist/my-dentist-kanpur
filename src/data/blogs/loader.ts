@@ -10,6 +10,8 @@ const contentMap: Record<
   string,
   () => Promise<{ slug: string; content: string }>
 > = {
+  "dental-implant-vs-dental-bridge-kanpur": () =>
+    import("./dental-implant-vs-dental-bridge-kanpur"),
   "oral-cancer-symptoms-early-signs-screening-kanpur": () =>
     import("./oral-cancer-symptoms-early-signs-screening-kanpur"),
   "hollywood-smile-makeover-india-cost-veneers-aligners-guide": () =>

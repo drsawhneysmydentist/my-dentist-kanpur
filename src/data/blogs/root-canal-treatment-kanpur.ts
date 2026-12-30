@@ -212,6 +212,8 @@ export const content = `
 <li><strong>Usually resolves pain immediately</strong> — most patients feel dramatic relief from the underlying infection pain within a day of treatment.</li>
 </ul>
 
+<p>If a tooth cannot be saved, read <a href="/blog/dental-implant-vs-dental-bridge-kanpur">how implants and bridges replace it</a>.</p>
+
 <h2 id="when-to-visit">13. When You Should See a Dentist Immediately</h2>
 <p>Certain symptoms move a situation from "book a routine appointment soon" to "get seen urgently":</p>
 <ul>

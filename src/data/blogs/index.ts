@@ -17,6 +17,7 @@ export interface BlogMeta {
   seoTitle?: string; // optional <title> override (site suffix is appended); falls back to title
   metaDescription?: string; // optional meta description override; falls back to excerpt
   schemaType?: "Article" | "BlogPosting"; // JSON-LD @type for the post; omit to keep the default "Article"
+  updated?: string; // ISO date of the last substantive edit
   keywords?: string[]; // optional SEO keywords; emitted in BlogPosting JSON-LD and not shown on the page
   imagePosition?: string; // CSS object-position override for the card thumbnail, e.g. "50% 8%" — use only when the default center crop hides a face; omit to keep default centering
 }
@@ -27,6 +28,20 @@ export interface BlogMeta {
 // so the newest post appears first on /blog without any reordering.
 // ----------------------------------------------------------------
 export const blogRegistry: BlogMeta[] = [
+  {
+    slug: "dental-implant-vs-dental-bridge-kanpur",
+    title: "Dental Implant vs Dental Bridge in Kanpur: Which Is Better for Replacing a Missing Tooth?",
+    excerpt: "Compare a dental implant and a bridge for a missing tooth: healthy neighbouring teeth, bone, healing time, upkeep, risks and cost factors.",
+    seoTitle: "Dental Implant vs Bridge in Kanpur",
+    metaDescription: "Dental implant vs dental bridge in Kanpur: compare the effect on healthy teeth, bone, healing time and upkeep before your visit in Kakadeo.",
+    date: "2026-12-25",
+    featuredImage: "/images/blogs/dental-implant-vs-dental-bridge-kanpur.webp",
+    alt: "Illustration of a single dental implant with its abutment and crown in a lower jaw",
+    author: "Dr. Asheesh K. Sawhny",
+    category: "Treatments",
+    schemaType: "BlogPosting",
+    keywords: ["dental implant vs dental bridge in Kanpur", "implant or bridge for missing tooth", "dental bridge in Kanpur", "single tooth replacement Kanpur", "implant vs bridge cost", "fixed tooth replacement", "dental implant in Kakadeo", "bridge for missing molar", "implant-supported bridge", "missing tooth treatment Kanpur"],
+  },
   {
     slug: "oral-cancer-symptoms-early-signs-screening-kanpur",
     title: "Oral Cancer Symptoms in India: Early Warning Signs, Tobacco Risks & Screening in Kanpur",
@@ -262,13 +277,13 @@ export const blogRegistry: BlogMeta[] = [
   },
   {
     slug: "clear-aligners-vs-traditional-braces-kanpur",
-    title: "Clear Aligners vs Traditional Braces in 2026: Which Is Better for Your Smile?",
+    title: "Clear Aligners vs Traditional Braces in Kanpur: Which Is Right for Your Teeth?",
     excerpt:
       "Clear aligners or traditional braces? A specialist-written 2026 comparison of benefits, limitations, treatment time, upkeep and which conditions may need braces, from Dr Sawhney's My Dentist, Kanpur.",
-    seoTitle: "Clear Aligners in Kanpur vs Braces 2026",
+    seoTitle: "Clear Aligners vs Braces in Kanpur",
     metaDescription:
-      "Clear aligners in Kanpur or traditional braces in 2026? Compare comfort, duration, upkeep and suitability, and learn which cases need braces.",
-    date: "2026-11-04",
+      "Clear aligners vs braces in Kanpur: compare suitability, daily wear, comfort, cleaning and cost factors with an MDS orthodontist in Kakadeo.",
+    date: "2026-12-30",
     featuredImage: "/images/blogs/clear-aligners-vs-traditional-braces-kanpur.webp",
     alt: "Clear aligner tray held beside a smile with traditional metal braces, comparing clear aligners and braces at Dr Sawhney's My Dentist, Kakadeo, Kanpur",
     author: "Dr. Karuna Singh Sawhny",
@@ -277,7 +292,11 @@ export const blogRegistry: BlogMeta[] = [
     keywords: [
       "best dentist in Kanpur",
       "best orthodontist in Kanpur",
+      "clear aligners vs braces in Kanpur",
       "clear aligners in Kanpur",
+      "Invisalign vs braces",
+      "braces for adults",
+      "ceramic braces vs aligners",
       "Invisalign dentist in Kanpur",
       "braces treatment in Kanpur",
       "invisible braces in Kanpur",

@@ -46,6 +46,7 @@ Your browser does not support embedded video.
 <p>As an Invisalign doctor and provider in Kanpur with over a decade of aligner experience, Dr. Karuna treats children, teenagers, and adults with clear aligners as part of her orthodontic practice. Aligners tend to suit mild to moderate alignment issues particularly well; more complex bite corrections may still call for traditional braces, or a combination approach — which is exactly what a consultation is meant to establish.</p>
 
 <h2 id="braces-vs-aligners">5. Braces vs Clear Aligners — Which Is Right for You?</h2>
+<p>For a fuller side-by-side view, read <a href="/blog/clear-aligners-vs-traditional-braces-kanpur">our aligner and braces comparison guide</a>.</p>
 <p>There isn't a universal answer here, and being wary of anyone who gives you one before an examination is fair. Broadly:</p>
 <ul>
 <li><strong>Braces</strong> work continuously and don't rely on patient compliance, which makes them well suited to more complex movements and bite corrections.</li>

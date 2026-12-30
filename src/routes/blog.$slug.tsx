@@ -76,8 +76,8 @@ export const Route = createFileRoute("/blog/$slug")({
       headline: meta.title,
       description,
       datePublished: meta.date,
-      dateModified: meta.date,
-      image: `${SITE.url}${meta.featuredImage}`,
+      dateModified: meta.updated ?? meta.date,
+      image: { "@type": "ImageObject", url: `${SITE.url}${meta.featuredImage}`, caption: meta.alt },
       author: {
         "@type": "Person",
         name: authorName,
@@ -214,6 +214,7 @@ function BlogPostPage() {
           <p className="mt-5 text-sm text-muted-foreground">
             <time dateTime={meta.date}>{formatDate(meta.date)}</time>
             {meta.author && <> &bull; By {meta.author}</>}
+            {meta.updated && <> &bull; Updated {formatDate(meta.updated)}</>}
           </p>
 
           <ShareButtons url={pageUrl} title={meta.title} className="mt-5" />
@@ -224,6 +225,7 @@ function BlogPostPage() {
             <img
               src={meta.featuredImage}
               alt={meta.alt}
+              title={meta.alt}
               width={1200}
               height={500}
               loading="eager"

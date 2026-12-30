@@ -9,6 +9,7 @@ interface SitemapEntry {
   path: string;
   changefreq?: "weekly" | "monthly";
   priority?: string;
+  lastmod?: string;
 }
 
 export const Route = createFileRoute("/sitemap.xml")({
@@ -47,16 +48,15 @@ export const Route = createFileRoute("/sitemap.xml")({
               path: `/blog/${b.slug}`,
               changefreq: "monthly",
               priority: "0.6",
+              lastmod: b.updated ?? b.date,
             }),
           ),
         ];
 
-        const lastmod = new Date().toISOString().slice(0, 10);
-
         const urls = entries
           .map(
             (e) =>
-              `  <url>\n    <loc>${BASE_URL}${e.path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${e.changefreq}</changefreq>\n    <priority>${e.priority}</priority>\n  </url>`,
+              `  <url>\n    <loc>${BASE_URL}${e.path}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ""}\n    <changefreq>${e.changefreq}</changefreq>\n    <priority>${e.priority}</priority>\n  </url>`,
           )
           .join("\n");
 

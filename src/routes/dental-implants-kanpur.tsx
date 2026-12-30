@@ -313,6 +313,7 @@ function DentalImplantsPage() {
               <Link to="/root-canal-treatment-kanpur" className="text-aqua-deep underline underline-offset-4 hover:text-aqua">Root Canal Treatment</Link>
               <Link to="/gum-treatment-periodontics-kanpur" className="text-aqua-deep underline underline-offset-4 hover:text-aqua">Gum Treatment</Link>
               <Link to="/prosthodontics" className="text-aqua-deep underline underline-offset-4 hover:text-aqua">Crowns &amp; Bridges</Link>
+              <a href="/blog/dental-implant-vs-dental-bridge-kanpur" className="text-aqua-deep underline underline-offset-4 hover:text-aqua">Implant or bridge?</a>
               <Link to="/services" className="text-aqua-deep underline underline-offset-4 hover:text-aqua">All Services</Link>
             </div>
           </Reveal>

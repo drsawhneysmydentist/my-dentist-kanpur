@@ -43,6 +43,12 @@ export const content = `
 <li><strong>Limitation:</strong> food restrictions and more demanding cleaning. Poor hygiene around brackets can leave white marks on enamel.</li>
 </ul>
 
+<h2 id="research">What Does the Research Say?</h2>
+<p>For results, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13731811" target="_blank" rel="noopener noreferrer">a 2026 review of occlusal outcomes</a> found clear aligners and fixed appliances broadly comparable across selected malocclusions, without a consistent difference in treatment time, and called for better trials. <a href="https://pubmed.ncbi.nlm.nih.gov/39947778/" target="_blank" rel="noopener noreferrer">a 2025 effectiveness review</a> found both worked well for simple cases treated without extractions, while complex cases need more study.</p>
+<p>For gum health and comfort, <a href="https://pubmed.ncbi.nlm.nih.gov/42270616/" target="_blank" rel="noopener noreferrer">a 2026 meta-analysis</a> favoured aligners on plaque and gum scores, early pain and quality of life. However, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10178428/" target="_blank" rel="noopener noreferrer">an umbrella review</a> judged periodontal health comparable. Good daily cleaning matters with either appliance.</p>
+<h2 id="daily-life">Comfort, Food and Speech in Daily Life</h2>
+<p>Expect pressure or soreness for a few days after a new tray or a braces adjustment. Aligner edges or attachments can feel rough at first, and some people notice a slight lisp that usually settles. Brackets and wires can rub the cheeks; orthodontic wax may help. Aligners come out for meals, so frequent snacking means frequent removal and cleaning. With braces, cut firm foods into small pieces and avoid sticky or very hard items.</p>
+<p>If you lose or crack an aligner, contact your orthodontist before moving to another tray. If a bracket or wire breaks, arrange a repair rather than waiting for the next routine visit.</p>
 <h2 id="duration">How Long Does Treatment Take?</h2>
 <p>Treatment can range from several months for minor corrections to about two years for complex ones. Neither option is automatically faster. Duration depends on how far teeth must move, your age and, for aligners, how consistently they are worn. Be cautious of fixed timelines promised before an examination. A retainer is essential afterwards.</p>
 
@@ -61,6 +67,8 @@ export const content = `
 </ul>
 <p>Published studies, which you can browse on <a href="https://pubmed.ncbi.nlm.nih.gov/?term=clear+aligners+versus+fixed+appliances" target="_blank" rel="noopener noreferrer">PubMed</a>, generally find aligners effective for mild to moderate cases but less predictable for certain movements.</p>
 
+<h2 id="age-groups">Adults, Teenagers and Children</h2>
+<p>Adults can have either option if teeth and gums are healthy; existing crowns, bridges or implants affect planning, and implants themselves do not move. If you also have a gap, read about <a href="/blog/dental-implant-vs-dental-bridge-kanpur">replacing a missing tooth with an implant or bridge</a> and plan both together. For teenagers, honest consideration of daily wear habits matters. Children who are still growing may need a different, staged approach, so an early assessment is useful even if treatment waits. See what we covered at our <a href="/blog/orthodontic-check-up-camp-kanpur-school-invisalign-open-day">school orthodontic camp</a>.</p>
 <h2 id="why-consult-orthodontist">Why an Orthodontist Consultation Matters</h2>
 <p>Orthodontists complete specialist training beyond dental school, as the <a href="https://www.aaoinfo.org/" target="_blank" rel="noopener noreferrer">American Association of Orthodontists</a> explains. That training helps identify <em>why</em> teeth are crooked: the teeth, the jaw, or both. Diagnosis uses an examination, photographs, X-rays and, where useful, digital scans. Gum disease and decay should be treated before teeth are moved. The <a href="https://www.nidcr.nih.gov/" target="_blank" rel="noopener noreferrer">National Institute of Dental and Craniofacial Research</a> offers plain-language guidance on gum disease.</p>
 
@@ -76,6 +84,8 @@ export const content = `
 
 <p>If aligners are the first step of a cosmetic plan, see how they fit with veneers and whitening in our <a href="/blog/hollywood-smile-makeover-india-cost-veneers-aligners-guide">Hollywood smile makeover guide</a>.</p>
 
+<h2 id="first-visit">What to Expect at Your First Orthodontic Visit</h2>
+<p>Bring your concerns, medical history and any recent dental X-rays. Ask which tooth and bite changes are realistic, whether extractions, attachments or refinements may be needed, how often you will be reviewed, what the estimate includes and what retention will involve. Orthodontic treatment can carry risks such as decay marks, gum problems, root shortening and movement back after treatment, so ask how these will be monitored. A <a href="/blog/electric-vs-manual-toothbrushes">suitable toothbrush</a> and technique are worth discussing too.</p>
 <h2 id="faqs">Frequently Asked Questions</h2>
 
 <h3>Are clear aligners better than braces?</h3>
@@ -104,6 +114,8 @@ export const content = `
 
 <h2 id="conclusion">Conclusion: Clear Aligners in Kanpur or Braces?</h2>
 <p>Clear aligners in Kanpur are an excellent choice for many patients, and traditional braces remain the dependable option for complex corrections. The right answer comes from a proper diagnosis. To find out which suits your smile, <a href="/contact#consultation-form">book an orthodontic consultation</a> at Dr Sawhney's My Dentist, Kakadeo, or read more about our <a href="/orthodontist-kanpur">orthodontic services</a>. This article is educational and does not replace personal dental advice.</p>
+
+<p><em>Results and treatment time vary. This article is general education, not a diagnosis.</em></p>
 
 <h2 id="sources">Sources and Further Reading</h2>
 <ul>
